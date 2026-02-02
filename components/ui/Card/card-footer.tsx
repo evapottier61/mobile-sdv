@@ -34,7 +34,7 @@ function CardFooter () {
                 <FontAwesome 
                     name='thumbs-o-up' 
                     size={24} 
-                    color = {isLiked? Colors.light.background : Colors.light.gray}
+                    color = {isLiked ? Colors.light.background : Colors.light.gray}
                 />
             </TouchableOpacity>
             <View style={styles.separator}/>
